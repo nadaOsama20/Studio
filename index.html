@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eterna Lens Studio - Event & Portrait Photography</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav-container">
+            <a href="#home" class="logo-container">
+                <span class="logo-text">Eterna Lens</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#about" class="nav-link">Portfolio</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="slider-container">
+            <div class="progress-ring">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+
+            <div class="slider-stage" id="sliderStage"></div>
+
+            <div class="text-overlay" id="textOverlay">
+                <h2 class="slide-title" id="slideTitle">Timeless Memories</h2>
+                <p class="slide-description" id="slideDescription">
+                    Capturing your most precious celebrations — weddings, graduations, birthdays, and family moments — with artistic precision and emotional depth.
+                </p>
+            </div>
+
+            <button class="nav-arrow prev" id="prevArrow" aria-label="Previous"></button>
+            <button class="nav-arrow next" id="nextArrow" aria-label="Next"></button>
+
+            <div class="controls">
+                <button class="control-btn play-pause-btn" id="playPauseBtn" title="Play/Pause">
+          <span class="play-icon"></span>
+          <span class="pause-icon"></span>
+        </button>
+            </div>
+
+            <div class="dots" id="dots"></div>
+            <div class="thumbnails-container" id="thumbnails"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">
+                    Professional event photography crafted with creativity, precision, and a deep understanding of what makes each moment truly special.
+                </p>
+            </div>
+
+            <div class="services-container">
+                <div class="services-tabs">
+                    <div class="service-tab active" data-service="weddings">
+                        <span class="service-tab-icon">💍</span>
+                        <h3>Wedding Photography</h3>
+                        <p>Elegant storytelling of your big day</p>
+                    </div>
+
+                    <div class="service-tab" data-service="graduations">
+                        <span class="service-tab-icon">🎓</span>
+                        <h3>Graduation Shoots</h3>
+                        <p>Celebrate your success with pride</p>
+                    </div>
+
+                    <div class="service-tab" data-service="portraits">
+                        <span class="service-tab-icon">🎉</span>
+                        <h3>Birthday & Kids Sessions</h3>
+                        <p>Fun, joyful, and full of life</p>
+                    </div>
+                </div>
+
+                <div class="services-content">
+                    <div class="service-content active" id="weddings">
+                        <div class="service-content-icon">💍</div>
+                        <h2>Wedding Photography</h2>
+                        <p>
+                            Our team captures the essence of your wedding day — every smile, every glance, and every detail — in a refined and cinematic style.
+                        </p>
+                        <ul class="service-features">
+                            <li>Full-day wedding coverage</li>
+                            <li>Engagement and pre-wedding sessions</li>
+                            <li>High-end color grading and retouching</li>
+                            <li>Luxury photo albums and video highlights</li>
+                            <li>Same-day sneak peeks available</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-content" id="graduations">
+                        <div class="service-content-icon">🎓</div>
+                        <h2>Graduation Photography</h2>
+                        <p>
+                            Celebrate your academic achievements with elegant portraits and dynamic group photos that showcase your success story.
+                        </p>
+                        <ul class="service-features">
+                            <li>On-campus or studio sessions</li>
+                            <li>Solo and group packages</li>
+                            <li>Professional lighting and styling</li>
+                            <li>Instant digital delivery options</li>
+                            <li>Creative background setups</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-content" id="portraits">
+                        <div class="service-content-icon">🎉</div>
+                        <h2>Birthday & Kids Photography</h2>
+                        <p>
+                            From first birthdays to joyful family milestones, we create vibrant, heartwarming photos that preserve pure happiness.
+                        </p>
+                        <ul class="service-features">
+                            <li>Studio or outdoor sessions</li>
+                            <li>Custom themes and props</li>
+                            <li>Playful environment for kids</li>
+                            <li>Fast editing turnaround</li>
+                            <li>Premium digital gallery access</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="about" class="section about">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Our Portfolio</h2>
+                <p class="section-subtitle">
+                    A showcase of real stories, real emotions, and the artistry behind each celebration we capture.
+                </p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-timeline">
+                    <div class="timeline-line"></div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-year">2016</div>
+                        <div class="timeline-title">First Wedding Project</div>
+                        <div class="timeline-description">Our journey began documenting intimate weddings and quickly expanded through word of mouth.</div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-year">2019</div>
+                        <div class="timeline-title">Corporate & Graduation Events</div>
+                        <div class="timeline-description">Expanded our expertise to formal events, delivering quality storytelling and timeless portraits.</div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-year">2022</div>
+                        <div class="timeline-title">Kids & Family Sessions</div>
+                        <div class="timeline-description">Introduced creative, heartwarming shoots focused on families, children, and birthdays.</div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-year">2025</div>
+                        <div class="timeline-title">Eterna Lens Studio Today</div>
+                        <div class="timeline-description">A trusted brand for event photography known for elegance, precision, and emotional storytelling.</div>
+                    </div>
+                </div>
+
+                <div class="about-tech">
+                    <div class="tech-card">
+                        <div class="tech-icon">📷</div>
+                        <div class="tech-title">Premium Equipment</div>
+                        <div class="tech-description">Top-tier cameras and lenses to ensure exceptional clarity and dynamic range in every frame.</div>
+                    </div>
+
+                    <div class="tech-card">
+                        <div class="tech-icon">🎞️</div>
+                        <div class="tech-title">Artistic Editing</div>
+                        <div class="tech-description">Our in-house editing team enhances every image while keeping natural tones and emotions intact.</div>
+                    </div>
+
+                    <div class="tech-card">
+                        <div class="tech-icon">💡</div>
+                        <div class="tech-title">Creative Direction</div>
+                        <div class="tech-description">Each session is carefully guided for perfect composition, light, and mood.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">
+                    Ready to capture your special moments? Reach out to book your session or request a custom quote.
+                </p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" required />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Tell us about your event or session idea..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h4>Studio Location</h4>
+                            <p>Gaza City, Palestine</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-details">
+                            <h4>Phone & WhatsApp</h4>
+                            <p>+970 59 123 4567</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div class="contact-details">
+                            <h4>Email Address</h4>
+                            <p>contact@eternalens.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">🕐</div>
+                        <div class="contact-details">
+                            <h4>Working Hours</h4>
+                            <p>Monday - Saturday: 9:00 AM - 9:00 PM<br />Closed on Sundays</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+
+                        <span class="footer-logo-text">Eterna Lens</span>
+                    </div>
+                    <p class="footer-description">
+                        Eterna Lens Studio specializes in professional event and portrait photography. We capture emotions, elegance, and timeless stories through our lens.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📷</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">💼</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">Wedding Photography</a>
+                        <a href="#" class="footer-link">Graduation Portraits</a>
+                        <a href="#" class="footer-link">Kids Sessions</a>
+                        <a href="#" class="footer-link">Birthday Shoots</a>
+                        <a href="#" class="footer-link">Family Packages</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">About Us</a>
+                        <a href="#" class="footer-link">Portfolio</a>
+                        <a href="#" class="footer-link">Careers</a>
+                        <a href="#" class="footer-link">Press</a>
+                        <a href="#" class="footer-link">Blog</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">Help Center</a>
+                        <a href="#" class="footer-link">Privacy Policy</a>
+                        <a href="#" class="footer-link">Terms of Service</a>
+                        <a href="#" class="footer-link">Booking Info</a>
+                        <a href="#" class="footer-link">Contact Support</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    © 2025 Eterna Lens Studio. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
